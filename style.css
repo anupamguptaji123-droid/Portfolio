@@ -1,0 +1,63 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: grey;
+}
+.container {
+    width: 70%;
+    height: 80%;
+    margin: auto;
+    background-color: antiquewhite;
+    padding: 80px;
+    border-radius: 10px;
+}
+h1{
+    text-align: center;
+}
+
+.main{
+    display: flex;
+    gap: 20px;
+}
+
+.left{
+    width: 40%;
+}
+
+.photo{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;background: rgba(71, 206, 255, 0);
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+    overflow: hidden;
+}
+
+.photo img{
+    width: 110%;
+    height: 150%;
+    object-fit: cover;
+    display: block;
+}
+
+.skills{
+    background: navy;
+    padding: 0px;
+    border-radius: 8px;
+}
+
+.right{
+    width: 130%;
+    background: #eeeeeeb6;
+   padding: 2px;
+    border-radius: 8px;
+}
+
+.footer a{
+  margin: 10px;
+  text-decoration: none;
+  padding: 8px 12px;
+  color: rgb(147, 143, 188);
+  border-radius: 5px;
+}
